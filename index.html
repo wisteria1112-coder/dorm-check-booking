@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f6f0e8" />
-  <title>宿舍期末檢查｜預約系統</title>
+  <title>期末離宿預約</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -56,9 +56,8 @@ const TIMES = Array.from({length:12}, (_,i)=>`${String(i+10).padStart(2,'0')}:00
 // 日期格式 YYYY-MM-DD；時間格式 HH:00。全天不開放可填 "ALL"。
 // 下列為範例（前面有 // 不會生效），請依自己的行程修改：
 const UNAVAILABLE = {
-  // "2027-01-03": ["10:00", "14:00"],
-  // "2027-01-04": "ALL",
-  // "2027-01-05": ["18:00", "19:00", "20:00"],
+  "2027-01-05": ["14:00", "15:00", "16:00"],
+  "2027-01-08": ["10:00", "11:00", "12:00"],
 };
 // 台灣時間：時段開始後即停止接受新預約。
 const slotIsFuture=(date,time,now=Date.now())=>Date.parse(`${date}T${time}:00+08:00`)>now;
